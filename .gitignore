@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets / env
+.env
+.env.local
+*.secret
+
+# Project data (athlete data is private)
+data/raw/
+data/processed/
+data/cache/
+*.fit
+*.fitcsv
+*.tcx
+*.gpx
+athlete.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
